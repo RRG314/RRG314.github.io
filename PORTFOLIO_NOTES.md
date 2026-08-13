@@ -14,7 +14,7 @@ To keep the site current:
 3. Curate the research grid instead of listing every repository. Each entry
    should answer what the project does and link to evidence.
 4. Keep education wording current without implying a degree has been completed.
-5. Preserve honest scope: do not add performance, security, or scientific
+5. State the role of AI assistance clearly and avoid personal-title or expertise
+   claims that suggest the work was completed without that assistance.
+6. Preserve honest scope: do not add performance, security, or scientific
    claims unless a linked repository contains reproducible support.
-6. Refresh `assets/portfolio/og.png` whenever the site identity or headline
-   changes materially.
