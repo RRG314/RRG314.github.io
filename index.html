@@ -3,19 +3,17 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#f7f7f4">
-    <meta name="description" content="Selected software projects, technical experiments, and books by Steven Reid, created with AI-assisted workflows.">
-    <meta property="og:title" content="Steven Reid — Selected Work">
-    <meta property="og:description" content="Software projects, technical experiments, and books created with AI-assisted workflows.">
+    <meta name="theme-color" content="#ffffff">
+    <meta name="description" content="Projects, technical experiments, and books by Steven Reid, with clear notes on scope and AI-assisted development.">
+    <meta property="og:title" content="Steven Reid — Projects and published work">
+    <meta property="og:description" content="Browser projects, technical experiments, and books by Steven Reid.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://rrg314.github.io/">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Steven Reid — Selected Work">
-    <meta name="twitter:description" content="Software projects, technical experiments, and books created with AI-assisted workflows.">
     <link rel="canonical" href="https://rrg314.github.io/">
     <link rel="stylesheet" href="assets/portfolio.css">
     <script src="assets/portfolio.js" defer></script>
-    <title>Steven Reid — Selected Work</title>
+    <title>Steven Reid — Projects and published work</title>
   </head>
   <body>
     <a class="skip-link" href="#content">Skip to content</a>
@@ -28,9 +26,9 @@
           <span aria-hidden="true">Menu</span>
         </button>
         <nav class="navigation" id="navigation" aria-label="Primary navigation" data-menu>
-          <a href="#projects">Projects</a>
+          <a href="#featured">Featured projects</a>
+          <a href="#more-projects">More projects</a>
           <a href="#books">Books</a>
-          <a href="#repositories">Repositories</a>
           <a href="#about">About</a>
           <a href="mailto:sreid1118@gmail.com">Contact</a>
         </nav>
@@ -41,100 +39,199 @@
       <section class="intro" id="top">
         <div class="shell intro-grid">
           <div>
-            <p class="section-label">Portfolio / 2026</p>
-            <h1>Selected work</h1>
+            <p class="eyebrow">Portfolio</p>
+            <h1>Projects and published work</h1>
           </div>
           <div class="intro-copy">
-            <p>A collection of websites, software projects, technical experiments, and books I have worked on.</p>
-            <p class="process-note">This work uses substantial AI assistance across coding, design, research, testing, editing, and writing.</p>
-            <p class="education-note">Currently studying physics at Carroll Community College.</p>
+            <p>I work on browser-based tools, games, technical references, and research prototypes. This site is a record of what they do, how far along they are, and what is different about each one.</p>
+            <p class="process-note"><strong>Process note:</strong> AI assistance is a substantial part of my work across coding, design, research organization, testing, editing, and writing. The projects are presented here without suggesting that every part was completed independently.</p>
+            <p class="education-note">Currently pursuing a physics degree at Carroll Community College.</p>
           </div>
         </div>
       </section>
 
-      <section class="section projects" id="projects">
+      <section class="section featured" id="featured">
         <div class="shell">
           <header class="section-header">
-            <p class="section-label">01 / Projects</p>
-            <h2>Live websites and larger builds</h2>
+            <p class="eyebrow">Featured projects</p>
+            <h2>Larger projects with a clear working purpose</h2>
           </header>
 
-          <article class="project project-primary">
-            <a class="project-image" href="https://worldexplorer3d.io" target="_blank" rel="noreferrer">
-              <img src="assets/portfolio/showcase/world-explorer-drive.png" alt="Driving through Baltimore in World Explorer 3D" width="1265" height="494">
-            </a>
-            <div class="project-details">
-              <p class="project-type">Browser-based 3D project</p>
-              <h3>World Explorer 3D</h3>
-              <p>World Explorer turns map data into explorable 3D environments. A user can choose a location, then move through it by walking, driving, flying, or boating. The same browser runtime also includes multiplayer rooms, building tools, interiors, ocean environments, the Moon, Mars, and space.</p>
-              <p class="project-context">Uses OpenStreetMap-derived geometry, public data sources, Three.js, WebGL, and Firebase services.</p>
-              <div class="project-links">
-                <a href="https://worldexplorer3d.io" target="_blank" rel="noreferrer">Open website ↗</a>
-                <a href="https://github.com/RRG314/WorldExplorer3D" target="_blank" rel="noreferrer">View repository ↗</a>
+          <article class="case-study">
+            <div class="case-media media-pair">
+              <a href="https://e34lore.com" target="_blank" rel="noreferrer" aria-label="Visit E34 Lore">
+                <img src="assets/portfolio/showcase/e34-lore-home.jpg" alt="E34 Lore home screen showing a three-dimensional BMW E34" width="1350" height="680">
+              </a>
+              <a href="https://e34lore.com" target="_blank" rel="noreferrer" aria-label="Visit E34 Lore guided repair view">
+                <img src="assets/portfolio/showcase/e34-lore-repair.jpg" alt="E34 Lore guided repair view for an automatic transmission service" width="1365" height="900" loading="lazy">
+              </a>
+            </div>
+            <div class="case-copy">
+              <div class="status-line"><span class="status active">Active</span><span>BMW technical reference</span></div>
+              <h3>E34 Lore</h3>
+              <p class="summary">A browser-based workshop reference for BMW E30, E34, and E36 models. It combines a 3D vehicle, parts identification, catalog drawings, guided repair sequences, technical sources, and private records for a user’s own cars.</p>
+              <div class="specifics">
+                <h4>What sets it apart</h4>
+                <p>The same part can be located on the 3D car, checked against catalog material, followed through an access and removal sequence, and saved to a specific vehicle. That connection between visual location, documentation, and ownership records is the central idea.</p>
+              </div>
+              <p class="scope-note">Coverage varies by model. The visual reference and scanner are aids, not dimensional guarantees or replacements for repair procedures. Independent project; not affiliated with BMW.</p>
+              <div class="text-links">
+                <a href="https://e34lore.com" target="_blank" rel="noreferrer">Visit E34 Lore</a>
+                <a href="https://github.com/RRG314/e34lore" target="_blank" rel="noreferrer">View source</a>
               </div>
             </div>
           </article>
 
-          <div class="project-grid">
-            <article class="project project-secondary">
-              <a class="project-image" href="https://billbounty.net" target="_blank" rel="noreferrer">
-                <img src="assets/portfolio/showcase/bill-bounty-home.png" alt="Bill Bounty homepage and active currency hunt" width="1440" height="1000" loading="lazy">
+          <article class="case-study reverse">
+            <div class="case-media">
+              <a href="https://worldexplorer3d.io" target="_blank" rel="noreferrer" aria-label="Visit World Explorer 3D">
+                <img src="assets/portfolio/showcase/world-explorer-v57.jpg" alt="A city generated from map data in World Explorer 3D" width="1600" height="900" loading="lazy">
               </a>
-              <div class="project-details">
-                <p class="project-type">Currency website</p>
-                <h3>Bill Bounty</h3>
-                <p>A website for scanning U.S. bills, checking active bounty hunts, identifying collectible serial-number patterns, registering notes, and following verified sightings.</p>
-                <p class="project-context">Built with Next.js, TypeScript, PostgreSQL, Prisma, and Stripe.</p>
-                <div class="project-links"><a href="https://billbounty.net" target="_blank" rel="noreferrer">Open website ↗</a></div>
+            </div>
+            <div class="case-copy">
+              <div class="status-line"><span class="status active">Active</span><span>Geospatial browser sandbox</span></div>
+              <h3>World Explorer 3D</h3>
+              <p class="summary">A real-world browser sandbox that turns a chosen location into a playable 3D area. It supports travel on foot and by land, air, sea, and space vehicles, along with saved characters, careers, racing, building, ocean research, planetary exploration, and multiplayer rooms.</p>
+              <div class="specifics">
+                <h4>What sets it apart</h4>
+                <p>The world is not limited to one handcrafted map. A player can start from a selected place and the system builds a scene from OpenStreetMap and other public data, while distinguishing mapped observations from generated or modeled content.</p>
+              </div>
+              <p class="scope-note">This is a game and exploration project, not a navigation or surveying tool.</p>
+              <div class="text-links">
+                <a href="https://worldexplorer3d.io" target="_blank" rel="noreferrer">Open World Explorer 3D</a>
+                <a href="https://github.com/RRG314/WorldExplorer3D" target="_blank" rel="noreferrer">View source</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-study">
+            <figure class="case-media">
+              <img src="assets/portfolio/showcase/bill-bounty-home.png" alt="Bill Bounty interface showing a published currency hunt" width="1440" height="1000" loading="lazy">
+              <figcaption>Interface captured while the public deployment was active.</figcaption>
+            </figure>
+            <div class="case-copy">
+              <div class="status-line"><span class="status paused">Deployment paused</span><span>Currency scavenger hunt</span></div>
+              <h3>Bill Bounty</h3>
+              <p class="summary">A no-purchase-necessary scavenger hunt built around specific U.S. bills. Each hunt names a denomination, serial number, series, and Federal Reserve district. Participants can report sightings or submit evidence that they possess the target bill.</p>
+              <div class="specifics">
+                <h4>What sets it apart</h4>
+                <p>The target is one physical bill rather than a generic serial-number pattern. Claims use bill images, a serial close-up, one-time verification, and manual review; a verified bill can continue to collect sightings after the original claim.</p>
+              </div>
+              <p class="scope-note">Voluntary contributions fund a bounty but do not buy entry or improve eligibility. The public deployment at billbounty.net is currently paused.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section more-projects" id="more-projects">
+        <div class="shell">
+          <header class="section-header section-header-split">
+            <div>
+              <p class="eyebrow">More projects</p>
+              <h2>Education, engineering, planning, and games</h2>
+            </div>
+            <a href="https://github.com/RRG314?tab=repositories" target="_blank" rel="noreferrer">Browse all repositories</a>
+          </header>
+
+          <div class="project-grid">
+            <article class="project-card">
+              <a class="card-image" href="https://rrg314.github.io/e34-physics-laboratory/" target="_blank" rel="noreferrer">
+                <img src="assets/portfolio/showcase/e34-physics-lab.png" alt="E34 Physics Laboratory lesson and vehicle interface" width="1440" height="1000" loading="lazy">
+              </a>
+              <div class="card-copy">
+                <div class="status-line"><span class="status active">Active prototype</span></div>
+                <h3>E34 Physics Laboratory</h3>
+                <p>Uses one car as a continuous model for mechanics: motion unlocks driving controls, rotational physics explains wheels and the driveline, and energy and momentum connect to ramps and impacts. It is a learning prototype, not an accredited course or repair guide.</p>
+                <div class="text-links">
+                  <a href="https://rrg314.github.io/e34-physics-laboratory/" target="_blank" rel="noreferrer">Open project</a>
+                  <a href="https://github.com/RRG314/e34-physics-laboratory" target="_blank" rel="noreferrer">View source</a>
+                </div>
               </div>
             </article>
 
-            <article class="project project-secondary">
-              <a class="project-image" href="https://profos.net" target="_blank" rel="noreferrer">
-                <img src="assets/portfolio/showcase/profos-platform-preview.jpg" alt="ProfOS workspace for managing profile information and work evidence" width="1265" height="712" loading="lazy">
+            <article class="project-card">
+              <a class="card-image" href="https://rrg314.github.io/encabulator-lab/" target="_blank" rel="noreferrer">
+                <img src="assets/portfolio/showcase/encabulator-assembly.png" alt="Explodable mechanical assembly in Encabulator Lab" width="762" height="460" loading="lazy">
               </a>
-              <div class="project-details">
-                <p class="project-type">Professional-record website</p>
-                <h3>ProfOS</h3>
-                <p>A website for organizing work evidence, credentials, capabilities, career goals, and opportunities in one structured professional record.</p>
-                <p class="project-context">Includes private review workflows, work-sample packets, opportunity tracking, and employer-facing profiles.</p>
-                <div class="project-links"><a href="https://profos.net" target="_blank" rel="noreferrer">Open website ↗</a></div>
+              <div class="card-copy">
+                <div class="status-line"><span class="status active">Active prototype</span></div>
+                <h3>Encabulator Lab</h3>
+                <p>An engineering archive for fictional machinery treated with real documentation discipline: original references, explodable CAD assemblies, operating test benches, source notes, and stated validation limits. The models are preliminary digital studies, not manufacturing releases.</p>
+                <div class="text-links">
+                  <a href="https://rrg314.github.io/encabulator-lab/" target="_blank" rel="noreferrer">Open project</a>
+                  <a href="https://github.com/RRG314/encabulator-lab" target="_blank" rel="noreferrer">View source</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="card-image" href="https://rrg314.github.io/Common-Table/" target="_blank" rel="noreferrer">
+                <img src="assets/portfolio/showcase/common-table.png" alt="Common Table food-system planning interface for Carroll County" width="1440" height="1000" loading="lazy">
+              </a>
+              <div class="card-copy">
+                <div class="status-line"><span class="status developing">In development</span></div>
+                <h3>Common Table</h3>
+                <p>A deterministic planning lab that starts with population and nutrition, then models production, processing, storage, shipments, reserves, affordability, and trade. Its current detailed fixture focuses on Carroll and Frederick counties; it is not presented as policy-ready.</p>
+                <div class="text-links">
+                  <a href="https://rrg314.github.io/Common-Table/" target="_blank" rel="noreferrer">Open project</a>
+                  <a href="https://github.com/RRG314/Common-Table" target="_blank" rel="noreferrer">View source</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card">
+              <a class="card-image" href="https://rrg314.github.io/StreetRacer/" target="_blank" rel="noreferrer">
+                <img src="assets/portfolio/showcase/street-racer.png" alt="Street Racer location selection screen" width="1440" height="1000" loading="lazy">
+              </a>
+              <div class="card-copy">
+                <div class="status-line"><span class="status developing">Early beta</span></div>
+                <h3>Street Racer</h3>
+                <p>A browser racing experiment that turns OpenStreetMap road geometry into playable routes. It includes preset cities, custom locations, free roam, time trials, checkpoints, police, drifting, boost, and recorded custom tracks.</p>
+                <div class="text-links">
+                  <a href="https://rrg314.github.io/StreetRacer/" target="_blank" rel="noreferrer">Open project</a>
+                  <a href="https://github.com/RRG314/StreetRacer" target="_blank" rel="noreferrer">View source</a>
+                </div>
               </div>
             </article>
           </div>
+
+          <article class="previous-project">
+            <div>
+              <p class="eyebrow">Previous deployment</p>
+              <h3>ProfOS</h3>
+            </div>
+            <div>
+              <p>A structured workspace for credentials, work evidence, goals, opportunities, and review packets. It treated a professional profile as a maintained record rather than a one-page résumé.</p>
+              <p class="scope-note">The public deployment at profos.net is currently paused.</p>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section books" id="books">
         <div class="shell">
           <header class="section-header">
-            <p class="section-label">02 / Books</p>
-            <h2>Books currently listed on Amazon</h2>
+            <p class="eyebrow">Books</p>
+            <h2>Published work</h2>
           </header>
 
           <div class="book-list">
             <article class="book-row">
-              <div class="book-number">01</div>
               <div class="book-title">
+                <p class="book-kind">Speculative fiction</p>
                 <h3>The Ignorance of Gods</h3>
-                <p>Speculative fiction</p>
               </div>
-              <div class="book-description">
-                <p>When an advanced AI begins preserving memory as part of a continuing self, the people responsible for it must decide what obligations exist before consciousness can be proven.</p>
-              </div>
-              <a class="row-link" href="https://www.amazon.com/s?k=The+Ignorance+of+Gods+Steven+Reid&amp;i=stripbooks" target="_blank" rel="noreferrer">Amazon ↗</a>
+              <p>When an advanced AI begins preserving memory as part of a continuing self, the people responsible for it must decide what obligations exist before consciousness can be proven.</p>
+              <a href="https://www.amazon.com/s?k=The+Ignorance+of+Gods+Steven+Reid&amp;i=stripbooks" target="_blank" rel="noreferrer">Find on Amazon</a>
             </article>
 
             <article class="book-row">
-              <div class="book-number">02</div>
               <div class="book-title">
+                <p class="book-kind">Published book</p>
                 <h3>Colonizers of the Code</h3>
-                <p>Published work</p>
               </div>
-              <div class="book-description">
-                <p>Currently available on Amazon. A direct product link and official description can be added when those details are available.</p>
-              </div>
-              <a class="row-link" href="https://www.amazon.com/s?k=Colonizers+of+the+Code+Steven+Reid&amp;i=stripbooks" target="_blank" rel="noreferrer">Amazon ↗</a>
+              <p>A published book currently available through Amazon.</p>
+              <a href="https://www.amazon.com/s?k=Colonizers+of+the+Code+Steven+Reid&amp;i=stripbooks" target="_blank" rel="noreferrer">Find on Amazon</a>
             </article>
           </div>
         </div>
@@ -142,44 +239,30 @@
 
       <section class="section repositories" id="repositories">
         <div class="shell">
-          <header class="section-header section-header-split">
-            <div>
-              <p class="section-label">03 / Repositories</p>
-              <h2>Selected technical work</h2>
-            </div>
-            <a href="https://github.com/RRG314?tab=repositories" target="_blank" rel="noreferrer">View all repositories ↗</a>
+          <header class="section-header">
+            <p class="eyebrow">Selected repositories</p>
+            <h2>Research and technical experiments</h2>
           </header>
-
           <div class="repository-list">
             <a href="https://github.com/RRG314/topological-adam" target="_blank" rel="noreferrer">
               <span class="repo-name">Topological Adam</span>
-              <span class="repo-description">PyTorch optimizer experiments with trajectory diagnostics and reproducible benchmarks.</span>
-              <span class="repo-arrow">↗</span>
-            </a>
-            <a href="https://github.com/RRG314/rdt-spatial-index" target="_blank" rel="noreferrer">
-              <span class="repo-name">RDT Spatial Index</span>
-              <span class="repo-description">Adaptive spatial-indexing implementations, tests, and benchmark artifacts.</span>
-              <span class="repo-arrow">↗</span>
-            </a>
-            <a href="https://github.com/RRG314/rge256" target="_blank" rel="noreferrer">
-              <span class="repo-name">RGE256</span>
-              <span class="repo-description">Deterministic ARX-based pseudorandom generator experiments and validation tools.</span>
-              <span class="repo-arrow">↗</span>
+              <span>Optimizer experiments with trajectory diagnostics and reproducible benchmarks.</span>
+              <span class="repo-action">Repository</span>
             </a>
             <a href="https://github.com/RRG314/Protected-State-Correction-Theory" target="_blank" rel="noreferrer">
               <span class="repo-name">Protected-State Correction Theory</span>
-              <span class="repo-description">Work on recoverability, impossibility, and repair under constrained observation.</span>
-              <span class="repo-arrow">↗</span>
+              <span>Work on recoverability, impossibility, and repair under constrained observation.</span>
+              <span class="repo-action">Repository</span>
             </a>
-            <a href="https://github.com/RRG314/Common-Table" target="_blank" rel="noreferrer">
-              <span class="repo-name">Common Table</span>
-              <span class="repo-description">An open planning project for testing alternatives to the United States food system.</span>
-              <span class="repo-arrow">↗</span>
+            <a href="https://github.com/RRG314/rdt-spatial-index" target="_blank" rel="noreferrer">
+              <span class="repo-name">RDT Spatial Index</span>
+              <span>Adaptive spatial-indexing implementations, tests, and benchmark artifacts.</span>
+              <span class="repo-action">Repository</span>
             </a>
-            <a href="https://github.com/RRG314/MagnetoHydroDynamic-research" target="_blank" rel="noreferrer">
-              <span class="repo-name">Magnetohydrodynamics Research</span>
-              <span class="repo-description">Euler-potential formulations, exact cases, limits, and symbolic checks.</span>
-              <span class="repo-arrow">↗</span>
+            <a href="https://github.com/RRG314/geospatial-world-synthesis" target="_blank" rel="noreferrer">
+              <span class="repo-name">Geospatial World Synthesis</span>
+              <span>Experiments in reconstructing playable environments from geographic data.</span>
+              <span class="repo-action">Repository</span>
             </a>
           </div>
         </div>
@@ -188,16 +271,16 @@
       <section class="section about" id="about">
         <div class="shell about-grid">
           <header class="section-header">
-            <p class="section-label">04 / About</p>
+            <p class="eyebrow">About</p>
             <h2>Steven Reid</h2>
           </header>
           <div class="about-copy">
-            <p>This portfolio is a record of projects, experiments, and books I have worked on. I am based in Manchester, Maryland, and I am currently pursuing a degree in physics at Carroll Community College.</p>
-            <p>AI assistance is a substantial part of my process. I use it for coding, design, research organization, testing, editing, and writing support. The descriptions here explain the resulting work without claiming that every part was completed independently.</p>
+            <p>I am based in Manchester, Maryland, and currently pursuing a degree in physics at Carroll Community College. My projects range from browser applications and games to technical references, computational models, and books.</p>
+            <p>I use AI extensively as a working tool. I still make the project choices, decide what to keep, test the results, and take responsibility for what is published, but the assistance is substantial and is not hidden here.</p>
             <div class="contact-links">
-              <a href="https://github.com/RRG314" target="_blank" rel="noreferrer">GitHub ↗</a>
-              <a href="https://orcid.org/0009-0003-9132-3410" target="_blank" rel="noreferrer">ORCID ↗</a>
-              <a href="mailto:sreid1118@gmail.com">sreid1118@gmail.com ↗</a>
+              <a href="https://github.com/RRG314" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="https://orcid.org/0009-0003-9132-3410" target="_blank" rel="noreferrer">ORCID</a>
+              <a href="mailto:sreid1118@gmail.com">sreid1118@gmail.com</a>
             </div>
           </div>
         </div>
@@ -207,7 +290,7 @@
     <footer class="site-footer">
       <div class="shell footer-inner">
         <p>© <span data-year>2026</span> Steven Reid</p>
-        <a href="#top">Back to top ↑</a>
+        <a href="#top">Back to top</a>
       </div>
     </footer>
   </body>
